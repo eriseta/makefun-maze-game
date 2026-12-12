@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lanterndeep — a maze of moss, oil and wisps</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Lanterndeep maze game"></canvas>
+  <div id="touch-bar" aria-hidden="false">
+    <button id="btn-compass" type="button" title="Compass pulse (Space)">🧭 Pulse</button>
+    <button id="btn-chalk" type="button" title="Chalk mark (Q)">✕ Chalk</button>
+    <button id="btn-pause" type="button" title="Pause (P)">⏸ Pause</button>
+    <button id="btn-mute" type="button" title="Mute (M)">🔊 Sound</button>
+  </div>
+  <p id="hint">WASD / arrows to walk · Shift to hurry · Space compass pulse · Q chalk mark · click or tap a corridor to walk there</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
